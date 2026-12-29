@@ -24,6 +24,7 @@ cp ~/Projects/omarchy-acid-burn-theme/screensaver.txt ~/.config/omarchy/branding
 ## Files
 
 - `colors.toml` — palette
+- `kitty.conf`, `foot.ini`, `alacritty.toml`, `ghostty.conf` — green terminal text
 - `hyprland.lua` — yellow borders, glow, and shadow
 - `screensaver.txt` — ACID BURN graffiti screensaver wordmark
 - `backgrounds/` — stills, the flame GIF, and video loops
