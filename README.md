@@ -14,9 +14,17 @@ omarchy theme set acid-burn
 
 The first background is the default. Cycle backgrounds with `omarchy theme bg next`. `backgrounds/0-acid-clip.jpg` plays the matching loop in `backgrounds/loops/`.
 
+The screensaver wordmark is separate from the theme. Copy it into place after the theme is linked:
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp ~/Projects/omarchy-acid-burn-theme/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+```
+
 ## Files
 
 - `colors.toml` — palette
 - `hyprland.lua` — yellow borders, glow, and shadow
+- `screensaver.txt` — ACID BURN screensaver wordmark
 - `backgrounds/` — stills and one video loop
 - `preview.png` — theme preview
