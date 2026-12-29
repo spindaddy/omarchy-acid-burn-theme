@@ -1,4 +1,4 @@
--- Thick yellow frames with a soft glow, like the Hackers screens.
+-- Yellow frames with a light glow, like the Hackers screens.
 local active_border_color = { colors = { "rgba(f0b429ff)", "rgba(ffe08aff)" }, angle = 45 }
 local inactive_border_color = "rgba(8a6a1caa)"
 
@@ -6,7 +6,7 @@ hl.config({
   general = {
     gaps_in = 10,
     gaps_out = 16,
-    border_size = 7,
+    border_size = 4,
 
     col = {
       active_border = active_border_color,
@@ -26,7 +26,7 @@ hl.config({
 
     glow = {
       enabled = true,
-      range = 16,
+      range = 8,
       render_power = 1,
       color = { colors = { "rgba(f0b429dd)", "rgba(ffe08abb)" }, angle = 45 },
       color_inactive = "rgba(8a6a1c66)",
@@ -34,7 +34,7 @@ hl.config({
 
     shadow = {
       enabled = true,
-      range = 14,
+      range = 8,
       render_power = 1,
       offset = { 0, 0 },
       scale = 1.0,

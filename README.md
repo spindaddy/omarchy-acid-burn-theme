@@ -1,6 +1,6 @@
 # Acid Burn
 
-An Omarchy theme styled after the screens in *Hackers*: deep blue, green terminal text, and thick yellow window frames with a soft glow.
+An Omarchy theme styled after the screens in *Hackers*: deep blue, green terminal text, and yellow window frames with a light glow.
 
 ## Install
 
