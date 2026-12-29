@@ -12,7 +12,7 @@ ln -s ~/Projects/omarchy-acid-burn-theme ~/.config/omarchy/themes/acid-burn
 omarchy theme set acid-burn
 ```
 
-The first background is the default. Cycle backgrounds with `omarchy theme bg next`. `backgrounds/0-acid-clip.jpg` plays the matching loop in `backgrounds/loops/`.
+The first background is the default. Cycle backgrounds with `omarchy theme bg next`. `backgrounds/0-acid-clip.jpg` plays the matching loop in `backgrounds/loops/`. `backgrounds/0-hackers-flame.gif` is a short flame animation, and `backgrounds/0-hackers-flame.mp4` is the pixel flame loop fitted to a wide screen.
 
 The screensaver wordmark is separate from the theme. Copy it into place after the theme is linked:
 
@@ -26,5 +26,5 @@ cp ~/Projects/omarchy-acid-burn-theme/screensaver.txt ~/.config/omarchy/branding
 - `colors.toml` — palette
 - `hyprland.lua` — yellow borders, glow, and shadow
 - `screensaver.txt` — ACID BURN screensaver wordmark
-- `backgrounds/` — stills and one video loop
+- `backgrounds/` — stills, the flame GIF, and video loops
 - `preview.png` — theme preview
