@@ -1,0 +1,35 @@
+# Acid Burn — blue screen, yellow borders, green terminal text.
+mode = "dark"
+
+accent = "#f0b429"
+selection = "#1a3a5c"
+muted = "#3d5a80"
+
+background = "#071422"
+dark_background = "#040c16"
+darker_background = "#02070e"
+lighter_background = "#0e2438"
+
+foreground = "#d7f7e4"
+dark_foreground = "#6f9a84"
+light_foreground = "#eefcf4"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(f0b429ff) rgba(ffe08aff) 45deg"
+hyprland_inactive_border = "rgba(8a6a1caa)"
+
+red = "#ff5a3c"
+yellow = "#f0b429"
+orange = "#ff8a1f"
+green = "#5dff8a"
+cyan = "#3ad0e6"
+blue = "#3d7cff"
+magenta = "#c45cff"
+brown = "#c4a574"
+
+bright_red = "#ff8a70"
+bright_yellow = "#ffe08a"
+bright_green = "#9dffb8"
+bright_cyan = "#7aebf5"
+bright_blue = "#7aa6ff"
+bright_magenta = "#e0a0ff"
